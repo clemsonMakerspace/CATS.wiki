@@ -28,7 +28,7 @@ A user that is able to gain access to machines if they have the qualifications o
 * Two Factor Authentication #
 The system will be able to give the users two factor authentication. The users will be able to put both their RFID card and a PIN, or they can just put their RFID card for approval to use the machines.
 
-# CATS Software Execution #
+# CATS Execution #
 
 A program will be executed and running in the background continuously unless turned off otherwise. The program will gain access to the following attributes:
 
