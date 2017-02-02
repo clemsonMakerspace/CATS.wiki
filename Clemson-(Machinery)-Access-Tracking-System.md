@@ -5,7 +5,7 @@
 
 **Giandre Acosta**
 
-**Brad Hord**
+**Jonathan Hord**
 
 **Brice Grooms**
 
