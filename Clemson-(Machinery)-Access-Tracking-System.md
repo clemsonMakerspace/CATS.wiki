@@ -25,7 +25,7 @@
 
 **Web Admin:** Brad Hord, Giandre Acosta
 
-**Hardware:** Brice Grooms, Stefan Abare
+**Hardware:** Brice Grooms, Stefan Abare, Thor Brockman, Joshua McMillan
 
 ##Documentation
 
