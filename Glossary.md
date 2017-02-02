@@ -17,13 +17,15 @@ A user that has permission to all of the components of CATS. This includes the S
 * Web Administration - a web-based platform that allows the administrator to add, delete, or modify a user in the database.
 * Hardware - administrator will have access to CATS to check its status of hardware performance.
 * Software - administrator will have access to the software part of CATS to check the bugs or quality of code.
+* RFID - card reader for security and authentication and for use of CATS
+* PIN - (optional) set of numbers for security and authentication
 
 # Student | Faculty | Staff #
 
 A user that is able to gain access to machines if they have the qualifications or permissions. To gain access to a machine, the user will have the following attributes:
 
 * RFID - card reader for security and authentication
-* PIN - optional set of numbers for security and authentication
+* PIN - (optional) set of numbers for security and authentication
 
 * Two Factor Authentication #
 The system will be able to give the users two factor authentication. The users will be able to put both their RFID card and a PIN, or they can just put their RFID card for approval to use the machines.
