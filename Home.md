@@ -23,7 +23,7 @@
 
 **Software:** Owen Phillips, Giandre Acosta, Maurice Barnett, Garrett Ross
 
-**Web Admin:** Jonathan Hord, Giandre Acosta
+**Web Admin:** Jonathan Hord, Owen Phillips, Giandre Acosta
 
 **Hardware:** Brice Grooms, Stefan Abare, Thor Brockman, Joshua McMillan
 
