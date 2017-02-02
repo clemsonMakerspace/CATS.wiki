@@ -14,10 +14,23 @@ A user that is able to use CATS. User depends whether they are admin, student, f
 
 A user that has permission to all of the components of CATS. This includes the SQL server, web administration, CATS product, and permission to add/remove users to use machines.
 
-# Student #
+* Web Administration - a web-based platform that allows the administrator to add, delete, or modify a user in the database.
+* Hardware - administrator will have access to CATS to check its status of hardware performance.
+* Software - administrator will have access to the software part of CATS to check the bugs or quality of code.
 
-# Faculty/Staff #
+# Student | Faculty | Staff #
 
+A user that is able to gain access to machines if they have the qualifications or permissions. To gain access to a machine, the user will have the following attributes:
+
+* RFID - card reader for security and authentication
+* PIN - optional set of numbers for security and authentication
 
 * Two Factor Authentication #
 The system will be able to give the users two factor authentication. The users will be able to put both their RFID card and a PIN, or they can just put their RFID card for approval to use the machines.
+
+# CATS Software Execution #
+
+A program will be executed and running in the background continuously unless turned off otherwise. The program will gain access to the following attributes:
+
+* SQL - a database that will contain username, first/last name, PIN, password, campus ID, major, class, certification, authentication of machines, date of access, machine
+* Twilio - a cloud communications platform for building SMS, Voice & Messaging applications on an API built for global scale. This will be used to notify Admins of events.
