@@ -1,6 +1,7 @@
-###Welcome to CATS!###
+# Welcome to CATS!
 
-##Team Members#
+## Team Members
+
 **Owen Phillips**
 
 **Giandre Acosta**
@@ -19,7 +20,7 @@
 
 **Joshua McMillan**
 
-##Division of Development Responsibilities#
+## Division of Development Responsibilities
 
 **Software:** Owen Phillips, Giandre Acosta, Maurice Barnett, Garrett Ross
 
@@ -27,7 +28,7 @@
 
 **Hardware:** Brice Grooms, Stefan Abare, Thor Brockman, Joshua McMillan
 
-##Documentation
+## Documentation
 
 **[CATS Architecture and Documentation](https://github.com/clemsonMakerspace/CATS/blob/devel/Hardware/Makerspace%20Symposium%20Poster%20November%202016.pdf)**
 
