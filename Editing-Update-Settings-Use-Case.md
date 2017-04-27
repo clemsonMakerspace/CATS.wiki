@@ -1,18 +1,18 @@
-#Update Settings for Web Administration#
+# Update Settings for Web Administration#
 
 ## Actors
 
 * Admin
 
-##Preconditions
+## Preconditions
 
 * Admin has been authenticated.
 
-##Postconditions
+## Postconditions
 
 * Updates to the settings have been saved
 
-##Main Success Scenario
+## Main Success Scenario
 1. Admin requests to update settings.
 
 2. System displays list of user profiles.
@@ -27,7 +27,7 @@
 
 _Steps 3-6 repeat until the admin is finished._
 
-##Extensions
+## Extensions
 
 **1a**. Admin selects user profile and requests to delete the profile:
 
